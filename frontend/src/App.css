@@ -1,0 +1,85 @@
+.app-container{
+  background-color: #0f172a;
+  color:white;
+}
+.navbar{
+ background:radial-gradient(ellipse at top, #0d1b2a, #000);
+
+color: rgb(197, 221, 220) !important;
+ border-color: rgb(146, 144, 156,0.5) !important;
+}
+.navlink:hover{
+ color:rgb(22, 173, 238) !important ;
+ font-weight: 500;
+}
+
+/* footer */
+footer {
+  background: radial-gradient(ellipse at top, #0d1b2a, #000);
+}
+footer ul li:hover {
+  color: #0dcaf0;
+  cursor: pointer;
+}
+
+/* hosting styleing */
+.host-section {
+  height: 100vh;
+  background-color: #0f172a;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Radial gradient rings */
+.host-section::before {
+  content: "";
+  position: absolute;
+  width: 1200px;
+  height: 1200px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.1) 0%,
+    transparent 70%
+  );
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: pulse 6s infinite ease-in-out;
+  z-index: 0;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.3; transform: translate(-50%, -50%) scale(1); }
+  50% { opacity: 0.6; transform: translate(-50%, -50%) scale(1.1); }
+  100% { opacity: 0.3; transform: translate(-50%, -50%) scale(1); }
+}
+
+h1, h2 {
+  position: relative;
+  z-index: 1;
+}
+
+/* Fancy glowing button */
+.create-btn {
+  background: linear-gradient(90deg, #ffffff, #e2e8f0);
+  color: #000;
+  font-weight: 500;
+  border: none;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.2);
+  position: relative;
+  z-index: 1;
+}
+
+.create-btn:hover {
+  background: linear-gradient(90deg, #a5b4fc, #c084fc, #f9a8d4);
+  color: #fff;
+  transform: scale(1.05);
+  box-shadow: 0 0 40px rgba(168, 85, 247, 0.5);
+}
+
+.text-muted-light {
+  color: #bbb; 
+}
